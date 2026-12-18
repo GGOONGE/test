@@ -1,0 +1,6 @@
+{
+  "name": "합격 점수 계산기 (A형)",
+  "description": "기본 점수, 가산점, 합격 기준 점수를 입력하여 총점과 합격 판정 및 부족 점수를 계산하는 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
